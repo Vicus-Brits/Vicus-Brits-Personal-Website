@@ -11,6 +11,7 @@ export const site = {
   techbookArticle: 'https://vicusbrits.substack.com/p/define-design-deliver-defend-engineering',
   artifactCentredArticle: 'https://vicusbrits.substack.com/p/artifact-centred-ai-engineering',
   leadingSubmarinesArticle: 'https://vicusbrits.substack.com/p/leading-submarines',
+  aiProjectTriangleArticle: 'https://vicusbrits.substack.com/p/ai-broke-the-project-triangle',
   perspectivesSection: 'https://vicusbrits.substack.com/s/perspectives-ideas-observations-and',
   portrait: '/vicus-brits.webp' as string | null,
   navigation: [

@@ -10,10 +10,11 @@ export const site = {
   labSection: 'https://vicusbrits.substack.com/s/the-lab-one-human-ai-in-the-loop',
   techbookArticle: 'https://vicusbrits.substack.com/p/define-design-deliver-defend-engineering',
   artifactCentredArticle: 'https://vicusbrits.substack.com/p/artifact-centred-ai-engineering',
+  leadingSubmarinesArticle: 'https://vicusbrits.substack.com/p/leading-submarines',
   perspectivesSection: 'https://vicusbrits.substack.com/s/perspectives-ideas-observations-and',
   portrait: '/vicus-brits.webp' as string | null,
   navigation: [
-    { label: 'The Lab', href: 'https://www.vicusbrits.com/lab/techbook/' },
+    { label: 'The Lab', href: '/#lab' },
     { label: 'Writing', href: '/#writing' },
     { label: 'Library', href: '/#library' },
     { label: 'Connect', href: '/#connect' },
